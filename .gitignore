@@ -10,3 +10,6 @@ __pycache__/
 venv/
 .vscode/
 .idea/
+second_review/data/
+second_review/models/
+second_review/RT_IOT2022.csv
